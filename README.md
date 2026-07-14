@@ -56,3 +56,6 @@ This project is licensed under the MIT License. See [LICENSE.txt](./LICENSE.txt)
 ## Author
 
 **Naddi Mounika**
+## Status
+
+Week 1 environment setup completed successfully.
